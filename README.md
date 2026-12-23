@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="violeta.png" alt="Violeta" width="300"/>
+</p>
+
 # Hi :)!
 
 ## My name is Violeta and I'm an undergraduate student of Artificial Intelligence at URJC, from Spain. Currently doing an Erasmus in Riga, at EKA University of Applied Sciences
