@@ -21,6 +21,33 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/violetasanchezolivencia)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:violetaolivencia@gmail.com)
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=violeta5639&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=violeta5639&mode=dark&v=2026-11-11" width="100%" alt="violeta5639's repositories as an aquarium" />
+</picture>
+
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=violeta5639&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=violeta5639&mode=dark&v=2026-11-11" width="100%" alt="About violeta5639: Frontend or full-stack engineer" />
+</picture>
+
+<a href="https://github.com/violeta5639/violeta5639"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=violeta5639&i=0&r=violeta5639&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=violeta5639&i=0&r=violeta5639&mode=dark&v=2026-11-11" width="49%" alt="violeta5639: " /></picture></a> <a href="https://github.com/violeta5639/controller-gestures-games-dino"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=violeta5639&i=1&r=controller-gestures-games-dino&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=violeta5639&i=1&r=controller-gestures-games-dino&mode=dark&v=2026-11-11" width="49%" alt="controller-gestures-games-dino: " /></picture></a>
+<a href="https://github.com/violeta5639/controller-gestures-games"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=violeta5639&i=2&r=controller-gestures-games&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=violeta5639&i=2&r=controller-gestures-games&mode=dark&v=2026-11-11" width="49%" alt="controller-gestures-games: Proyecto práctico para la microcredencial universitaria de la Universidad de Huelva en visión por computador. Controlador de videojuego Dino de google con los gestos de la mano." /></picture></a> <a href="https://github.com/violeta5639/atariTrainingGame"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=violeta5639&i=3&r=atariTrainingGame&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=violeta5639&i=3&r=atariTrainingGame&mode=dark&v=2026-11-11" width="49%" alt="atariTrainingGame: Deep Reinforcement Learning agent (PPO) trained from pixels to play Atari Mario Bros using Stable-Baselines3. --- Agente de Aprendizaje por Refuerzo Profundo entrenado desde cero para jugar a Mario Bros de Atari." /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=violeta5639&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=violeta5639&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, Python, JavaScript, HTML, CSS" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=violeta5639&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=violeta5639&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<a href="https://github.com/violeta5639">GitHub</a>
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=violeta5639&layout=compact&theme=tokyonight" alt="languages graph"/>
 </p>
