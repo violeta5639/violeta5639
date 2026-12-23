@@ -17,15 +17,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/violetasanchezolivencia)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:violetaolivencia@gmail.com)
 
-## Featured projects
-
-- [waste-ai](https://github.com/violeta5639/waste-ai): Flask web app that classifies waste photos into cardboard, glass, metal, paper, plastic and trash, with MobileNetV2 and transfer learning. Part of SuperHerwin, a hackathon project on waste management and sustainable habits.
-- [my-portfolio](https://github.com/violeta5639/my-portfolio): bilingual personal portfolio with an interactive AI and vision playground in the browser.
-- [atariTrainingGame](https://github.com/violeta5639/atariTrainingGame): deep reinforcement learning agent, PPO with Stable-Baselines3, trained from pixels to play Mario Bros.
-- [anomaly-detection-ensemble-ml](https://github.com/violeta5639/anomaly-detection-ensemble-ml): ensemble models with Random Forest, anomaly detection and next state prediction, with dashboard and API.
-
-I also have Unreal Engine experience with Arcan Unreal, a first person crossbow game with enemies, elemental ammunition and a HUD.
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=violeta5639&layout=compact&theme=tokyonight" alt="languages graph"/>
 </p>
