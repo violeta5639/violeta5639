@@ -1,9 +1,15 @@
 # Hi :)!
 
 ## My name is Violeta and I'm an undergraduate student of Artificial Intelligence at URJC, from Spain. Currently doing an Erasmus in Riga, at EKA University of Applied Sciences
-<br><br>
+<br>
 
-<p align="left">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=violeta5639&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=violeta5639&mode=dark&v=2026-11-11" width="100%" alt="violeta5639's repositories as an aquarium" />
+</picture>
+<sub>Every fish is one of my repositories :)</sub>
+<br><br>
+<p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="40" height="40"/>
@@ -18,12 +24,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/violetasanchezolivencia)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:violetaolivencia@gmail.com)
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=violeta5639&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=violeta5639&mode=dark&v=2026-11-11" width="100%" alt="violeta5639's repositories as an aquarium" />
-</picture>
 
-<sub>Every fish is one of my repositories</sub>
+
+
 
 
 <a href="https://github.com/violeta5639"></a>
