@@ -1,56 +1,35 @@
-<h2 data-importer="text" align="left">Hi :)! <br>My name is Violeta and I'm a undergraduate student of Artificial Intelligence at URJC, from Spain. Currently doing an Erasmus in Riga, at EKA University of Applied Sciences</h2>
+# Hi :)!
 
-###
+## My name is Violeta and I'm an undergraduate student of Artificial Intelligence at URJC, from Spain. Currently doing an Erasmus in Riga, at EKA University of Applied Sciences
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="30" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="30" alt="blender logo"  />
-</div>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" alt="Blender" width="40" height="40"/>
+</p>
 
-###
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/violetasanchezolivencia)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:violetaolivencia@gmail.com)
 
-<div data-importer="socials" align="left">
-  <a href="https://www.linkedin.com/in/violetasanchezolivencia/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:violetaolivencia@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-</div>
+## Featured projects
 
-###
+- [waste-ai](https://github.com/violeta5639/waste-ai): Flask web app that classifies waste photos into cardboard, glass, metal, paper, plastic and trash, with MobileNetV2 and transfer learning. Part of SuperHerwin, a hackathon project on waste management and sustainable habits.
+- [my-portfolio](https://github.com/violeta5639/my-portfolio): bilingual personal portfolio with an interactive AI and vision playground in the browser.
+- [atariTrainingGame](https://github.com/violeta5639/atariTrainingGame): deep reinforcement learning agent, PPO with Stable-Baselines3, trained from pixels to play Mario Bros.
+- [anomaly-detection-ensemble-ml](https://github.com/violeta5639/anomaly-detection-ensemble-ml): ensemble models with Random Forest, anomaly detection and next state prediction, with dashboard and API.
 
-<br clear="both">
+I also have Unreal Engine experience with Arcan Unreal, a first person crossbow game with enemies, elemental ammunition and a HUD.
 
-<div data-importer="image" align="right">
-  <img data-importer="image" height="200" src="https://imgflip.com/gif/b8q3uz"  />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=violeta5639&layout=compact&theme=tokyonight" alt="languages graph"/>
+</p>
 
-###
-
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/violeta5639/violeta5639/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<br clear="both">
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/violeta5639/violeta5639/snake-output/snake.svg" alt="Snake animation" />
-
-###
+<p align="center">
+  <img src="https://raw.githubusercontent.com/violeta5639/violeta5639/output/github-contribution-grid-snake.svg" alt="Snake animation"/>
+</p>
