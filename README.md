@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="violeta.png" alt="Violeta" width="300"/>
-</p>
-
 # Hi :)!
 
 ## My name is Violeta and I'm an undergraduate student of Artificial Intelligence at URJC, from Spain. Currently doing an Erasmus in Riga, at EKA University of Applied Sciences
@@ -48,9 +44,12 @@
 
 <a href="https://github.com/violeta5639">GitHub</a>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=violeta5639&layout=compact&theme=tokyonight" alt="languages graph"/>
-</p>
+<table border="0" cellspacing="0" cellpadding="0" style="border: none;">
+  <tr>
+    <td valign="middle" style="border: none;"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=violeta5639&layout=compact&theme=tokyonight" alt="languages graph"/></td>
+    <td valign="middle" style="border: none;"><img src="violeta.png" alt="Violeta" width="250"/></td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/violeta5639/violeta5639/output/github-contribution-grid-snake.svg" alt="Snake animation"/>
